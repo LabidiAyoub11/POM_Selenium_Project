@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="60c75fc3-c636-4e0a-bb1c-abd5a383e4b9" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/POM_Selenium_Project.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BasePage/BasePage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BasePage/login_page.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Login_Page.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/conftest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/login_page_beta/login_page_beta.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pytest.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_login_page/test_login_page.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000093975674" />
+      <entry key="S5" value="1.0008853781673124" />
+      <entry key="S10" value="1.0604357279978447" />
+      <entry key="S30" value="2.4202023021880086" />
+      <entry key="S60" value="4.704474366261683" />
+      <entry key="M2" value="8.007611845422831" />
+      <entry key="M5" value="16.43603474323985" />
+      <entry key="M10" value="33.10313325972087" />
+      <entry key="M15" value="52.613429538507795" />
+      <entry key="M30" value="108.11029803642279" />
+      <entry key="H1" value="176.9769773353424" />
+      <entry key="H2" value="235.0286435866931" />
+      <entry key="H4" value="273.3982509607052" />
+      <entry key="D1" value="311.58272704333575" />
+      <entry key="W1" value="318.78046093355323" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.4681661009622315E-118" />
+      <entry key="S5" value="7.357157898214842E-48" />
+      <entry key="S10" value="2.712409357737064E-24" />
+      <entry key="S30" value="1.4092389643183475E-8" />
+      <entry key="S60" value="1.3654025527662733E-4" />
+      <entry key="M2" value="0.018444412804865994" />
+      <entry key="M5" value="0.4827323217457393" />
+      <entry key="M10" value="1.69195199992993" />
+      <entry key="M15" value="2.8696152584635737" />
+      <entry key="M30" value="5.803169940345397" />
+      <entry key="H1" value="9.206755102987739" />
+      <entry key="H2" value="11.99558475069252" />
+      <entry key="H4" value="13.813360257342286" />
+      <entry key="D1" value="15.606578835598151" />
+      <entry key="W1" value="15.94303849403651" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.006754197119592697" />
+      <entry key="MS500" value="0.36805671554204455" />
+      <entry key="S2" value="0.7788945957929256" />
+      <entry key="S5" value="0.9056720469055156" />
+      <entry key="S10" value="1.0084924668152486" />
+      <entry key="S30" value="2.382903174273972" />
+      <entry key="S60" value="4.673507399753876" />
+      <entry key="M2" value="8.001029130371014" />
+      <entry key="M5" value="16.89276119151001" />
+      <entry key="M10" value="34.763479528271446" />
+      <entry key="M15" value="55.44827400468526" />
+      <entry key="M30" value="113.8777737132798" />
+      <entry key="H1" value="186.15495545444887" />
+      <entry key="H2" value="247.0053172623092" />
+      <entry key="H4" value="287.20067502053735" />
+      <entry key="D1" value="327.1872390513993" />
+      <entry key="W1" value="334.7231976132138" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3Nnm3yJzW1TP7pN3X2xkHUO4MrN" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests for tests.test_login_page.test_login_page.test_login_page.executor": "Run",
+    "Python tests.Python tests for tests.test_login_page.test_login_page.test_login_page_using_basepage.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/aylabidi/PycharmProjects/POM_Selenium_Project/login_page",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\aylabidi\PycharmProjects\POM_Selenium_Project\login_page" />
+      <recent name="C:\Users\aylabidi\PycharmProjects\POM_Selenium_Project" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\aylabidi\PycharmProjects\POM_Selenium_Project\login_page" />
+      <recent name="C:\Users\aylabidi\PycharmProjects\POM_Selenium_Project" />
+      <recent name="C:\Users\aylabidi\PycharmProjects\POM_Selenium_Project\tests\test_login_page" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python tests.Python tests for tests.test_Login_Page.test_login_page.test_login_page">
+    <configuration name="Python tests for tests.test_Login_Page.test_login_page" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="POM_Selenium_Project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_Login_Page.test_login_page&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for tests.test_Login_Page.test_login_page.test_login_page" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="POM_Selenium_Project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_Login_Page.test_login_page.test_login_page&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python tests.Python tests for tests.test_Login_Page.test_login_page.test_login_page" />
+        <item itemvalue="Python tests.Python tests for tests.test_Login_Page.test_login_page" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-821f704e66d9-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.9437.214" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="60c75fc3-c636-4e0a-bb1c-abd5a383e4b9" name="Changes" comment="" />
+      <created>1797891009557</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797891009557</updated>
+      <workItem from="1797891010600" duration="5855000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/main.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/POM_Selenium_Project$.coverage" NAME=" Coverage Results" MODIFIED="1797896641587" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
