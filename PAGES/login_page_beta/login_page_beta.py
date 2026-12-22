@@ -3,7 +3,7 @@ from selenium.webdriver.common.by import By
 
 
 
-class login_page():
+class login_page_beta():
 
     URL = "https://the-internet.herokuapp.com/login"
 
