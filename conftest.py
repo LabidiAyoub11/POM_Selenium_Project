@@ -1,18 +1,27 @@
 import pytest
 from selenium import webdriver
 
-@pytest.fixture
-def driver():
-
-    driver = webdriver.Chrome()
-
-    driver.fullscreen_window()
-
-    try:
-
-        yield driver
+from PAGES.Login_Page.LoginPage import LoginPage
 
 
-    finally:
+@pytest.fixture(params=["chrome", "edge"])
+def driver(request):
 
-        driver.quit()
+    browser_name = request.param
+
+    if browser_name == "chrome":
+        browser = webdriver.Chrome()
+
+    elif browser_name == "edge":
+        browser = webdriver.Edge()
+
+    else:
+        raise ValueError(f"Unsupported browser: {browser_name}")
+
+    browser.maximize_window()
+
+    yield browser
+
+    browser.quit()
+
+

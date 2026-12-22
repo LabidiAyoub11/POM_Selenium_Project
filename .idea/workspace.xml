@@ -5,17 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="60c75fc3-c636-4e0a-bb1c-abd5a383e4b9" name="Changes" comment="first selenium projct with POM">
-      <change afterPath="$PROJECT_DIR$/PAGES/Login_Page/LoginPage.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PAGES/SECURE_Page/secure_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_Base_Page/test_base_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_page_navigation/test_navigation.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/POM_Selenium_Project.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/POM_Selenium_Project.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_page_navigation/conftest.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/BasePage/BasePage.py" beforeDir="false" afterPath="$PROJECT_DIR$/PAGES/BasePage/BasePage.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Login_Page/login_page.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/login_page_beta/login_page_beta.py" beforeDir="false" afterPath="$PROJECT_DIR$/PAGES/login_page_beta/login_page_beta.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_Login_Page/test_login_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_Login_Page/test_login_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/conftest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_page_navigation/test_navigation.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_page_navigation/test_navigation.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,61 +39,61 @@
 }]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.6738173403207417E-12" />
-      <entry key="MS500" value="0.004769528184515747" />
-      <entry key="S2" value="0.3951464693773674" />
-      <entry key="S5" value="1.0334631330062494" />
-      <entry key="S10" value="1.4348532052006082" />
-      <entry key="S30" value="1.7989003988782648" />
-      <entry key="S60" value="1.9880395730370073" />
-      <entry key="M2" value="2.257658467066136" />
-      <entry key="M5" value="3.266827469953661" />
-      <entry key="M10" value="9.953247099651856" />
-      <entry key="M15" value="21.364099510867106" />
-      <entry key="M30" value="64.85066744450732" />
-      <entry key="H1" value="151.13682519506366" />
-      <entry key="H2" value="262.5688686191597" />
-      <entry key="H4" value="359.49469176882735" />
-      <entry key="D1" value="476.3524067490445" />
-      <entry key="W1" value="500.7830781504749" />
+      <entry key="MS100" value="1.1416104856623277" />
+      <entry key="MS500" value="1.6815373695144369" />
+      <entry key="S2" value="2.354032470762097" />
+      <entry key="S5" value="3.0596387622071206" />
+      <entry key="S10" value="3.462403554953064" />
+      <entry key="S30" value="3.8032012108082793" />
+      <entry key="S60" value="3.902758757760581" />
+      <entry key="M2" value="4.138211430910748" />
+      <entry key="M5" value="6.411133381238847" />
+      <entry key="M10" value="11.365479846396681" />
+      <entry key="M15" value="18.292443308428464" />
+      <entry key="M30" value="50.61247887070998" />
+      <entry key="H1" value="129.10604902849445" />
+      <entry key="H2" value="244.10489876510252" />
+      <entry key="H4" value="351.8360288738696" />
+      <entry key="D1" value="488.54425906974836" />
+      <entry key="W1" value="517.9069594140337" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0000000000000027" />
-      <entry key="S30" value="1.0000137823971935" />
-      <entry key="S60" value="1.0040071982359886" />
-      <entry key="M2" value="1.0800601283858544" />
-      <entry key="M5" value="1.816515611194155" />
-      <entry key="M10" value="4.097450517968" />
-      <entry key="M15" value="6.638132719405028" />
-      <entry key="M30" value="12.940671321380618" />
-      <entry key="H1" value="20.9657679634282" />
-      <entry key="H2" value="29.017654917039497" />
-      <entry key="H4" value="35.26030105364418" />
-      <entry key="D1" value="42.321285209374935" />
-      <entry key="W1" value="43.7539539480907" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.210676889548942E-93" />
+      <entry key="S5" value="6.834969510667564E-38" />
+      <entry key="S10" value="2.764596198687948E-19" />
+      <entry key="S30" value="8.882780364753181E-7" />
+      <entry key="S60" value="0.0012986614014765664" />
+      <entry key="M2" value="0.050797948401936834" />
+      <entry key="M5" value="0.5148634923214257" />
+      <entry key="M10" value="1.6775186750904354" />
+      <entry key="M15" value="3.306304878981881" />
+      <entry key="M30" value="8.812343886848513" />
+      <entry key="H1" value="17.459349284451957" />
+      <entry key="H2" value="26.983835792528595" />
+      <entry key="H4" value="34.735249432404174" />
+      <entry key="D1" value="43.80305264969683" />
+      <entry key="W1" value="45.67707178877142" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="8.80938163388709E-12" />
-      <entry key="MS500" value="0.008311718053647854" />
-      <entry key="S2" value="0.596885329311719" />
-      <entry key="S5" value="1.544068178154411" />
-      <entry key="S10" value="2.145135655176553" />
-      <entry key="S30" value="2.6896465422065354" />
-      <entry key="S60" value="2.934213042159021" />
-      <entry key="M2" value="3.304782518364757" />
-      <entry key="M5" value="5.061590402083121" />
-      <entry key="M10" value="14.024979587750844" />
-      <entry key="M15" value="27.972101692852014" />
-      <entry key="M30" value="77.75670488142055" />
-      <entry key="H1" value="172.06930850590376" />
-      <entry key="H2" value="291.5604271838248" />
-      <entry key="H4" value="394.73797121900236" />
-      <entry key="D1" value="518.6700707108926" />
-      <entry key="W1" value="544.536491542937" />
+      <entry key="MS100" value="0.21924787091886613" />
+      <entry key="MS500" value="0.8980138187339488" />
+      <entry key="S2" value="1.9196426825850044" />
+      <entry key="S5" value="2.808552449823482" />
+      <entry key="S10" value="3.3152191213027713" />
+      <entry key="S30" value="3.7480307588701356" />
+      <entry key="S60" value="3.8755460568215527" />
+      <entry key="M2" value="4.173175623869419" />
+      <entry key="M5" value="6.914083625093164" />
+      <entry key="M10" value="13.02975181146144" />
+      <entry key="M15" value="21.582352831814415" />
+      <entry key="M30" value="59.40122715602226" />
+      <entry key="H1" value="146.53817025639054" />
+      <entry key="H2" value="271.06493929318765" />
+      <entry key="H4" value="386.55482087150125" />
+      <entry key="D1" value="532.343627412928" />
+      <entry key="W1" value="563.5834763042898" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -132,7 +125,7 @@
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
     "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "C:/Users/aylabidi/PycharmProjects/POM_Selenium_Project/login_page",
+    "last_opened_file_path": "C:/Users/aylabidi/PycharmProjects/POM_Selenium_Project/tests/test_page_navigation",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -145,6 +138,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\aylabidi\PycharmProjects\POM_Selenium_Project\tests\test_page_navigation" />
       <recent name="C:\Users\aylabidi\PycharmProjects\POM_Selenium_Project\login_page" />
       <recent name="C:\Users\aylabidi\PycharmProjects\POM_Selenium_Project" />
     </key>
@@ -278,7 +272,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1797891009557</updated>
-      <workItem from="1797891010600" duration="12252000" />
+      <workItem from="1797891010600" duration="13406000" />
     </task>
     <task id="LOCAL-00001" summary="first selenium projct with POM">
       <option name="closed" value="true" />
@@ -288,7 +282,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797897134051</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="first selenium projct with POM">
+      <option name="closed" value="true" />
+      <created>1797903473113</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797903473113</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -306,6 +308,7 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
+    <MESSAGE value="pom navigation and return types" />
     <MESSAGE value="first selenium projct with POM" />
     <option name="LAST_COMMIT_MESSAGE" value="first selenium projct with POM" />
   </component>
@@ -321,7 +324,7 @@
     </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/POM_Selenium_Project$.coverage" NAME=" Coverage Results" MODIFIED="1797903120099" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/POM_Selenium_Project$.coverage" NAME=" Coverage Results" MODIFIED="1797904407459" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/POM_Selenium_Project$login_page.coverage" NAME="login_page Coverage Results" MODIFIED="1797900899844" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PAGES/Login_Page" />
   </component>
 </project>
