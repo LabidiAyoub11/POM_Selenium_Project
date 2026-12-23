@@ -5,7 +5,7 @@ import pytest
 from selenium.webdriver.common.by import By
 #from pathlib import Path
 
-from Login_Page.LoginPage import LoginPage
+from    PAGES.Login_Page.LoginPage import LoginPage
 
 import logging
 
