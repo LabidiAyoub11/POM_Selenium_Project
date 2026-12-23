@@ -32,8 +32,16 @@ stage('Run Tests') {
     }
 
     post {
-        always {
-            junit allowEmptyResults: true, testResults: 'reports/results.xml'
-        }
+     always {
+        junit allowEmptyResults: true, testResults: 'reports/results.xml'
+
+        publishHTML(target: [
+            reportDir: 'reports',
+            reportFiles: 'report.html',
+            reportName: 'Selenium HTML Report',
+            keepAll: true,
+            alwaysLinkToLastBuild: true,
+            allowMissing: true
+        ])
     }
 }
