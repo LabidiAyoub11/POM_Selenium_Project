@@ -1,7 +1,7 @@
-from PAGES.Login_Page.LoginPage import LoginPage
 
 
 def test_navigation(login_page):
+
 
 
     # 3. Login and navigate to SecurePage
@@ -31,3 +31,18 @@ def test_navigation(login_page):
     assert login_page.find_element(
         login_page.username_locator
     ).is_displayed()
+
+    #pytest tests/test_page_navigation/test_navigation.py -v to run current test file
+
+    #pytest tests/test_page_navigation/test_navigation.py -n 2 -v to run 2 parllel tests on both browsers
+
+    #pytest tests/test_page_navigation/test_navigation.py -n 4 -v to run 4 parllel tests
+
+    # pytest tests/test_page_navigation/test_navigation.py -n auto -v to run automatically counted parllel tests
+
+
+    #pytest tests/ -n auto -v to run all tests in parallel
+
+    # pytest tests/ -n 2 -v to run 2 tests in parallel ( if tests = 6, all tests will run but 2 at a time )
+
+    #pytest tests/test_navigation.py::test_navigation tests/test_login_page.py::test_login_page -n 2 -v to run specific tests

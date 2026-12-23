@@ -1,7 +1,7 @@
 from selenium.webdriver.common.by import By
 
 from PAGES.BasePage.BasePage import BasePage
-from SECURE_Page.secure_page import Secure_Page
+from PAGES.SECURE_Page.secure_page import Secure_Page
 
 
 class LoginPage(BasePage):
