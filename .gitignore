@@ -1,0 +1,25 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PyCharm
+.idea/
+
+# Test reports
+reports/
+htmlcov/
+.coverage
+*.log
+
+# Screenshots
+screenshots/
+
+# Local environment variables
+.env
+.env.*
