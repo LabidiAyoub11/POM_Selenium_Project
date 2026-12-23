@@ -4,9 +4,10 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="60c75fc3-c636-4e0a-bb1c-abd5a383e4b9" name="Changes" comment="final_version before learning jenkins">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    <list default="true" id="60c75fc3-c636-4e0a-bb1c-abd5a383e4b9" name="Changes" comment="pytest.ini update for jenkins">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Jenkinsfile" beforeDir="false" afterPath="$PROJECT_DIR$/Jenkinsfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,23 +38,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0135096543702322" />
-      <entry key="MS500" value="1.5111840858815562" />
-      <entry key="S2" value="3.3815275691837687" />
-      <entry key="S5" value="6.460001429873452" />
-      <entry key="S10" value="9.662205598692504" />
-      <entry key="S30" value="13.93748550939093" />
-      <entry key="S60" value="16.732026060084458" />
-      <entry key="M2" value="21.023865350836104" />
-      <entry key="M5" value="26.958682604676696" />
-      <entry key="M10" value="30.058380367574422" />
-      <entry key="M15" value="31.267891707581924" />
-      <entry key="M30" value="32.57876078717449" />
-      <entry key="H1" value="33.27500768805977" />
-      <entry key="H2" value="33.737810735006036" />
-      <entry key="H4" value="42.59650573567908" />
-      <entry key="D1" value="411.16214441713527" />
-      <entry key="W1" value="757.0318635188628" />
+      <entry key="MS100" value="1.0418102370524909" />
+      <entry key="MS500" value="1.5608698790090534" />
+      <entry key="S2" value="3.44477594327419" />
+      <entry key="S5" value="6.37093627365575" />
+      <entry key="S10" value="8.516331800018738" />
+      <entry key="S30" value="10.81899613468416" />
+      <entry key="S60" value="11.89292856380969" />
+      <entry key="M2" value="12.78364487596271" />
+      <entry key="M5" value="17.387731663423665" />
+      <entry key="M10" value="33.21226810371032" />
+      <entry key="M15" value="48.20413306820708" />
+      <entry key="M30" value="76.13145448070169" />
+      <entry key="H1" value="98.57325965213535" />
+      <entry key="H2" value="113.03397710248333" />
+      <entry key="H4" value="129.00409550500828" />
+      <entry key="D1" value="499.03161004948015" />
+      <entry key="W1" value="850.9873181532885" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -63,35 +64,35 @@
       <entry key="S10" value="0.0" />
       <entry key="S30" value="0.0" />
       <entry key="S60" value="0.0" />
-      <entry key="M2" value="1.2616042753664551E-215" />
-      <entry key="M5" value="1.4178624250257668E-86" />
-      <entry key="M10" value="2.1776536479016153E-43" />
-      <entry key="M15" value="6.366049817948595E-29" />
-      <entry key="M30" value="2.6589816930379038E-14" />
-      <entry key="H1" value="8.606295062711848E-7" />
-      <entry key="H2" value="0.0061447123180523085" />
-      <entry key="H4" value="0.5567475606812862" />
-      <entry key="D1" value="24.71706932750143" />
-      <entry key="W1" value="47.52403131011271" />
+      <entry key="M2" value="3.624950656325844E-221" />
+      <entry key="M5" value="8.609653476780978E-89" />
+      <entry key="M10" value="1.6969326137130473E-44" />
+      <entry key="M15" value="1.1614144520030164E-29" />
+      <entry key="M30" value="1.135726982201507E-14" />
+      <entry key="H1" value="5.624650345073557E-7" />
+      <entry key="H2" value="0.004967538069787247" />
+      <entry key="H4" value="0.500585363779077" />
+      <entry key="D1" value="24.282884814968284" />
+      <entry key="W1" value="47.40386420411545" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9788956390313558" />
-      <entry key="MS500" value="1.4999031640310891" />
-      <entry key="S2" value="3.3744883499456724" />
-      <entry key="S5" value="6.454355017056042" />
-      <entry key="S10" value="9.657907347876003" />
-      <entry key="S30" value="13.93538712857781" />
-      <entry key="S60" value="16.730725467519342" />
-      <entry key="M2" value="21.023002579905082" />
-      <entry key="M5" value="26.95821687504168" />
-      <entry key="M10" value="30.058115793762223" />
-      <entry key="M15" value="31.267707063666155" />
-      <entry key="M30" value="32.578663985418174" />
-      <entry key="H1" value="33.27495895593268" />
-      <entry key="H2" value="33.74392441098799" />
-      <entry key="H4" value="43.152964753333414" />
-      <entry key="D1" value="435.87709082630937" />
-      <entry key="W1" value="804.5553074610785" />
+      <entry key="MS100" value="1.0124849679546652" />
+      <entry key="MS500" value="1.5500316447343594" />
+      <entry key="S2" value="3.4266718277329384" />
+      <entry key="S5" value="6.330757727495079" />
+      <entry key="S10" value="8.478413352296512" />
+      <entry key="S30" value="10.795359502912556" />
+      <entry key="S60" value="11.87504012615353" />
+      <entry key="M2" value="12.771454256155948" />
+      <entry key="M5" value="17.380987507213515" />
+      <entry key="M10" value="33.20747257954361" />
+      <entry key="M15" value="48.200203935692194" />
+      <entry key="M30" value="76.12888650892751" />
+      <entry key="H1" value="98.5717552312531" />
+      <entry key="H2" value="113.03812000569918" />
+      <entry key="H4" value="129.50400424641347" />
+      <entry key="D1" value="523.312337139917" />
+      <entry key="W1" value="898.3905861101382" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -268,7 +269,7 @@
       <option name="presentableId" value="Default" />
       <updated>1797891009557</updated>
       <workItem from="1797891010600" duration="15212000" />
-      <workItem from="1797967807759" duration="9072000" />
+      <workItem from="1797967807759" duration="11339000" />
     </task>
     <task id="LOCAL-00001" summary="first selenium projct with POM">
       <option name="closed" value="true" />
@@ -302,7 +303,47 @@
       <option name="project" value="LOCAL" />
       <updated>1798058535296</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="commiting .gitignore file">
+      <option name="closed" value="true" />
+      <created>1798058811899</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1798058811899</updated>
+    </task>
+    <task id="LOCAL-00006" summary="commiting .gitignore file">
+      <option name="closed" value="true" />
+      <created>1798058821776</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1798058821776</updated>
+    </task>
+    <task id="LOCAL-00007" summary="updating .gitignore file">
+      <option name="closed" value="true" />
+      <created>1798059071595</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1798059071595</updated>
+    </task>
+    <task id="LOCAL-00008" summary="updating .gitignore file">
+      <option name="closed" value="true" />
+      <created>1798060596371</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1798060596372</updated>
+    </task>
+    <task id="LOCAL-00009" summary="pytest.ini update for jenkins">
+      <option name="closed" value="true" />
+      <created>1798060691955</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1798060691955</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -324,7 +365,10 @@
     <MESSAGE value="first selenium projct with POM" />
     <MESSAGE value="pom (with pyfixture depandency)" />
     <MESSAGE value="final_version before learning jenkins" />
-    <option name="LAST_COMMIT_MESSAGE" value="final_version before learning jenkins" />
+    <MESSAGE value="commiting .gitignore file" />
+    <MESSAGE value="updating .gitignore file" />
+    <MESSAGE value="pytest.ini update for jenkins" />
+    <option name="LAST_COMMIT_MESSAGE" value="pytest.ini update for jenkins" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

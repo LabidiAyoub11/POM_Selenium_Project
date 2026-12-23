@@ -21,14 +21,14 @@ pipeline {
             }
         }
 
-        stage('Run Tests') {
-            steps {
-                bat '''
-                    if not exist reports mkdir reports
-                    .venv\\Scripts\\python.exe -m pytest -v --junitxml=reports/results.xml
-                '''
-            }
-        }
+stage('Run Tests') {
+    steps {
+        bat '''
+            if not exist reports mkdir reports
+            .venv\\Scripts\\python.exe -m pytest -v --junitxml=reports/results.xml --html=reports/report.html --self-contained-html
+        '''
+    }
+}
     }
 
     post {
