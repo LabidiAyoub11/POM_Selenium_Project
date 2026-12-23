@@ -6,6 +6,7 @@ pipeline {
     }
 
     stages {
+
         stage('Checkout') {
             steps {
                 checkout scm
@@ -14,34 +15,40 @@ pipeline {
 
         stage('Setup Python') {
             steps {
-                bat '''
-                    "%PYTHON%" -m venv .venv
+                bat """
+                    "${PYTHON}" -m venv .venv
                     .venv\\Scripts\\python.exe -m pip install -r requirements.txt
-                '''
+                """
             }
         }
 
-stage('Run Tests') {
-    steps {
-        bat '''
-            if not exist reports mkdir reports
-            .venv\\Scripts\\python.exe -m pytest -v --junitxml=reports/results.xml --html=reports/report.html --self-contained-html
-        '''
-    }
-}
+        stage('Run Tests') {
+            steps {
+                bat '''
+                    if not exist reports mkdir reports
+
+                    .venv\\Scripts\\python.exe -m pytest -v --junitxml=reports/results.xml --html=reports/report.html --self-contained-html
+                '''
+            }
+        }
     }
 
     post {
-     always {
-        junit allowEmptyResults: true, testResults: 'reports/results.xml'
+        always {
 
-        publishHTML(target: [
-            reportDir: 'reports',
-            reportFiles: 'report.html',
-            reportName: 'Selenium HTML Report',
-            keepAll: true,
-            alwaysLinkToLastBuild: true,
-            allowMissing: true
-        ])
+            // Publish JUnit XML results
+            junit testResults: 'reports/results.xml',
+                  allowEmptyResults: false
+
+            // Publish pytest HTML report
+            publishHTML(target: [
+                reportDir: 'reports',
+                reportFiles: 'report.html',
+                reportName: 'Selenium HTML Report',
+                keepAll: true,
+                alwaysLinkToLastBuild: true,
+                allowMissing: false
+            ])
+        }
     }
 }
