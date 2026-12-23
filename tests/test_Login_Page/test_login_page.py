@@ -5,6 +5,8 @@
 import pytest
 from selenium.webdriver.common.by import By
 #from pathlib import Path
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
 
 from    PAGES.Login_Page.LoginPage import LoginPage
 
@@ -30,6 +32,8 @@ logger = logging.getLogger(__name__)
 
 def test_login_page(driver,url,username_locator,username,password_locator,password):
 
+    wait = WebDriverWait(driver, 10)
+
     logger.info("Starting login test")
 
     my_child_login_page = LoginPage(driver)
@@ -50,6 +54,7 @@ def test_login_page(driver,url,username_locator,username,password_locator,passwo
 
     logger.info("Login Submitted")
 
+    wait.until(EC.url_contains("/secure"))
 
     assert "/secure" in driver.current_url
 

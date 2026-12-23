@@ -1,13 +1,18 @@
-
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
 
 def test_navigation(login_page):
 
-
+    wait = WebDriverWait(login_page.driver, 10)
 
     # 3. Login and navigate to SecurePage
     my_secure_page = login_page.login(
         "tomsmith",
         "SuperSecretPassword!"
+    )
+
+    wait.until(
+        EC.url_contains("/secure")
     )
 
     # 4. Verify successful navigation
@@ -20,6 +25,10 @@ def test_navigation(login_page):
 
     # 6. Logout and navigate back to LoginPage
     login_page = my_secure_page.click_logout()
+
+    wait.until(
+        EC.url_contains("/login")
+    )
 
     # 7. Verify logout URL
     assert "/login" in login_page.driver.current_url

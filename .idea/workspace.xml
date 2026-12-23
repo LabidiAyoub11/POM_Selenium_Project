@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="60c75fc3-c636-4e0a-bb1c-abd5a383e4b9" name="Changes" comment="adding html reports on jenkins" />
+    <list default="true" id="60c75fc3-c636-4e0a-bb1c-abd5a383e4b9" name="Changes" comment="adding comment : # Jenkins CI automatic build trigger test:&#10;to tyr poll SCM which automating jenkins build when detecting a repo change on GitHub">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_Login_Page/test_login_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_Login_Page/test_login_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_page_navigation/test_navigation.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_page_navigation/test_navigation.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -34,61 +38,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000142363247257" />
-      <entry key="S2" value="1.2202986061007763" />
-      <entry key="S5" value="2.8281571987623213" />
-      <entry key="S10" value="4.7970180241598115" />
-      <entry key="S30" value="7.230140858939469" />
-      <entry key="S60" value="8.059477839322414" />
-      <entry key="M2" value="8.637602532047465" />
-      <entry key="M5" value="11.520233884526878" />
-      <entry key="M10" value="22.03230654463563" />
-      <entry key="M15" value="34.90144254821453" />
-      <entry key="M30" value="64.84473123138055" />
-      <entry key="H1" value="93.43295309733172" />
-      <entry key="H2" value="113.61493911910453" />
-      <entry key="H4" value="133.10765437580227" />
-      <entry key="D1" value="504.825731941365" />
-      <entry key="W1" value="859.2042431239583" />
+      <entry key="MS100" value="1.7620218476334757" />
+      <entry key="MS500" value="3.6884012228441168" />
+      <entry key="S2" value="4.608106290317057" />
+      <entry key="S5" value="4.837188940385133" />
+      <entry key="S10" value="4.918019548080547" />
+      <entry key="S30" value="5.198144363279062" />
+      <entry key="S60" value="6.091342205237142" />
+      <entry key="M2" value="7.746907743920079" />
+      <entry key="M5" value="12.403915921378665" />
+      <entry key="M10" value="22.394080457240484" />
+      <entry key="M15" value="33.46732269924449" />
+      <entry key="M30" value="65.01574348691703" />
+      <entry key="H1" value="104.82093416054683" />
+      <entry key="H2" value="138.64030833255924" />
+      <entry key="H4" value="167.80388573352133" />
+      <entry key="D1" value="545.458744416709" />
+      <entry key="W1" value="906.1928658168416" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="3.5032061316938016E-223" />
-      <entry key="M5" value="1.346018749470014E-89" />
-      <entry key="M10" value="6.709610585307044E-45" />
-      <entry key="M15" value="6.2566573557243944E-30" />
-      <entry key="M30" value="8.335881200113403E-15" />
-      <entry key="H1" value="4.818749121904125E-7" />
-      <entry key="H2" value="0.004597911389377111" />
-      <entry key="H4" value="0.48160151459784717" />
-      <entry key="D1" value="24.12692065115793" />
-      <entry key="W1" value="47.36024890873204" />
+      <entry key="MS500" value="3.9579574865899225E-212" />
+      <entry key="S2" value="1.4104827567952993E-53" />
+      <entry key="S5" value="7.240142474440074E-22" />
+      <entry key="S10" value="2.690751284388818E-11" />
+      <entry key="S30" value="2.996570631076986E-4" />
+      <entry key="S60" value="0.01731060550956258" />
+      <entry key="M2" value="0.13156977430079672" />
+      <entry key="M5" value="0.4442858195146152" />
+      <entry key="M10" value="0.6665476873522369" />
+      <entry key="M15" value="0.763052027457365" />
+      <entry key="M30" value="0.8735284926419814" />
+      <entry key="H1" value="0.9346277903394079" />
+      <entry key="H2" value="0.9705569588006401" />
+      <entry key="H4" value="1.420812320744023" />
+      <entry key="D1" value="24.74164128861895" />
+      <entry key="W1" value="48.2518582139008" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="7.162663044513416E-21" />
-      <entry key="MS500" value="1.0769122831951237E-4" />
-      <entry key="S2" value="0.3182929871196474" />
-      <entry key="S5" value="2.2224298937640765" />
-      <entry key="S10" value="4.424632550424803" />
-      <entry key="S30" value="7.086201212672193" />
-      <entry key="S60" value="7.984693124096352" />
-      <entry key="M2" value="8.599361731910195" />
-      <entry key="M5" value="11.503751029113664" />
-      <entry key="M10" value="22.02266596996287" />
-      <entry key="M15" value="34.89415618901994" />
-      <entry key="M30" value="64.84025819924443" />
-      <entry key="H1" value="93.43036927525489" />
-      <entry key="H2" value="113.61812606668722" />
-      <entry key="H4" value="133.58828103058417" />
-      <entry key="D1" value="528.9504547364244" />
-      <entry key="W1" value="906.5638886209532" />
+      <entry key="MS100" value="1.6827033355725887" />
+      <entry key="MS500" value="3.6517999948423125" />
+      <entry key="S2" value="4.596389212137754" />
+      <entry key="S5" value="4.832243778098824" />
+      <entry key="S10" value="4.915457679608151" />
+      <entry key="S30" value="5.191443096266852" />
+      <entry key="S60" value="6.09352175676666" />
+      <entry key="M2" value="7.860150356420931" />
+      <entry key="M5" value="12.833873939718078" />
+      <entry key="M10" value="23.05051133252065" />
+      <entry key="M15" value="34.22211704098497" />
+      <entry key="M30" value="65.88351616875617" />
+      <entry key="H1" value="105.75186812178123" />
+      <entry key="H2" value="139.60870944034465" />
+      <entry key="H4" value="169.22331041019729" />
+      <entry key="D1" value="570.1981381381357" />
+      <entry key="W1" value="954.4441098937303" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -150,7 +154,7 @@
     </key>
   </component>
   <component name="RunManager" selected="Python tests.Python tests for tests.test_page_navigation.test_navigation.test_navigation">
-    <configuration name="Python tests for tests.Logging.test_logging.test_logging" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="Python tests for tests.test_Login_Page.test_login_page.test_login_page" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="POM_Selenium_Project" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -164,7 +168,7 @@
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.Logging.test_logging.test_logging&quot;" />
+      <option name="_new_target" value="&quot;tests.test_Login_Page.test_login_page.test_login_page&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
@@ -243,10 +247,10 @@
     <recent_temporary>
       <list>
         <item itemvalue="Python tests.Python tests for tests.test_page_navigation.test_navigation.test_navigation" />
+        <item itemvalue="Python tests.Python tests for tests.test_Login_Page.test_login_page.test_login_page" />
         <item itemvalue="Python tests.Python tests in tests" />
         <item itemvalue="Python tests.Python tests in test_navigation.py" />
         <item itemvalue="Python tests.Python tests in test_login_page.py" />
-        <item itemvalue="Python tests.Python tests for tests.Logging.test_logging.test_logging" />
       </list>
     </recent_temporary>
   </component>
@@ -265,7 +269,7 @@
       <option name="presentableId" value="Default" />
       <updated>1797891009557</updated>
       <workItem from="1797891010600" duration="15212000" />
-      <workItem from="1797967807759" duration="11594000" />
+      <workItem from="1797967807759" duration="13442000" />
     </task>
     <task id="LOCAL-00001" summary="first selenium projct with POM">
       <option name="closed" value="true" />
@@ -355,7 +359,23 @@
       <option name="project" value="LOCAL" />
       <updated>1798061601502</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="adding html reports on jenkins">
+      <option name="closed" value="true" />
+      <created>1798061729251</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1798061729251</updated>
+    </task>
+    <task id="LOCAL-00013" summary="adding comment : # Jenkins CI automatic build trigger test:&#10;to tyr poll SCM which automating jenkins build when detecting a repo change on GitHub">
+      <option name="closed" value="true" />
+      <created>1798062263675</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1798062263675</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -381,7 +401,8 @@
     <MESSAGE value="updating .gitignore file" />
     <MESSAGE value="pytest.ini update for jenkins" />
     <MESSAGE value="adding html reports on jenkins" />
-    <option name="LAST_COMMIT_MESSAGE" value="adding html reports on jenkins" />
+    <MESSAGE value="adding comment : # Jenkins CI automatic build trigger test:&#10;to tyr poll SCM which automating jenkins build when detecting a repo change on GitHub" />
+    <option name="LAST_COMMIT_MESSAGE" value="adding comment : # Jenkins CI automatic build trigger test:&#10;to tyr poll SCM which automating jenkins build when detecting a repo change on GitHub" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -395,7 +416,7 @@
     </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/POM_Selenium_Project$.coverage" NAME=" Coverage Results" MODIFIED="1798058417737" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/POM_Selenium_Project$.coverage" NAME=" Coverage Results" MODIFIED="1798063366634" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/POM_Selenium_Project$login_page.coverage" NAME="login_page Coverage Results" MODIFIED="1797900899844" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PAGES/Login_Page" />
   </component>
 </project>
