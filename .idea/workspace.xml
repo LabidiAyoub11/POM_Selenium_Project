@@ -4,15 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="60c75fc3-c636-4e0a-bb1c-abd5a383e4b9" name="Changes" comment="pom (with pyfixture depandency)">
-      <change afterPath="$PROJECT_DIR$/TEST_DATA/test_data.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/Logging/test_logging.py" afterDir="false" />
+    <list default="true" id="60c75fc3-c636-4e0a-bb1c-abd5a383e4b9" name="Changes" comment="final_version before learning jenkins">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PAGES/Login_Page/LoginPage.py" beforeDir="false" afterPath="$PROJECT_DIR$/PAGES/Login_Page/LoginPage.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/conftest.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pytest.ini" beforeDir="false" afterPath="$PROJECT_DIR$/pytest.ini" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_Login_Page/test_login_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_Login_Page/test_login_page.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_page_navigation/test_navigation.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_page_navigation/test_navigation.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,23 +37,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000000004" />
-      <entry key="S2" value="1.0001976067826865" />
-      <entry key="S5" value="1.0827748695888828" />
-      <entry key="S10" value="1.82773705091694" />
-      <entry key="S30" value="5.269691819974054" />
-      <entry key="S60" value="7.5181644640906935" />
-      <entry key="M2" value="9.06859889967145" />
-      <entry key="M5" value="10.176060370279826" />
-      <entry key="M10" value="10.578944908286495" />
-      <entry key="M15" value="10.717237034914735" />
-      <entry key="M30" value="10.857578381574253" />
-      <entry key="H1" value="10.928545666863204" />
-      <entry key="H2" value="11.070206702056375" />
-      <entry key="H4" value="19.847407019527115" />
-      <entry key="D1" value="388.79466803981774" />
-      <entry key="W1" value="734.2013211025021" />
+      <entry key="MS100" value="1.0135096543702322" />
+      <entry key="MS500" value="1.5111840858815562" />
+      <entry key="S2" value="3.3815275691837687" />
+      <entry key="S5" value="6.460001429873452" />
+      <entry key="S10" value="9.662205598692504" />
+      <entry key="S30" value="13.93748550939093" />
+      <entry key="S60" value="16.732026060084458" />
+      <entry key="M2" value="21.023865350836104" />
+      <entry key="M5" value="26.958682604676696" />
+      <entry key="M10" value="30.058380367574422" />
+      <entry key="M15" value="31.267891707581924" />
+      <entry key="M30" value="32.57876078717449" />
+      <entry key="H1" value="33.27500768805977" />
+      <entry key="H2" value="33.737810735006036" />
+      <entry key="H4" value="42.59650573567908" />
+      <entry key="D1" value="411.16214441713527" />
+      <entry key="W1" value="757.0318635188628" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -69,35 +63,35 @@
       <entry key="S10" value="0.0" />
       <entry key="S30" value="0.0" />
       <entry key="S60" value="0.0" />
-      <entry key="M2" value="3.99785492709883E-215" />
-      <entry key="M5" value="2.249032051651939E-86" />
-      <entry key="M10" value="2.742644907669302E-43" />
-      <entry key="M15" value="7.424329133851376E-29" />
-      <entry key="M30" value="2.871500783670155E-14" />
-      <entry key="H1" value="8.943613596823053E-7" />
-      <entry key="H2" value="0.006263974094313333" />
-      <entry key="H4" value="0.5621245098531361" />
-      <entry key="D1" value="24.75669553038174" />
-      <entry key="W1" value="47.534908144446156" />
+      <entry key="M2" value="1.2616042753664551E-215" />
+      <entry key="M5" value="1.4178624250257668E-86" />
+      <entry key="M10" value="2.1776536479016153E-43" />
+      <entry key="M15" value="6.366049817948595E-29" />
+      <entry key="M30" value="2.6589816930379038E-14" />
+      <entry key="H1" value="8.606295062711848E-7" />
+      <entry key="H2" value="0.0061447123180523085" />
+      <entry key="H4" value="0.5567475606812862" />
+      <entry key="D1" value="24.71706932750143" />
+      <entry key="W1" value="47.52403131011271" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8010698775896221" />
-      <entry key="MS500" value="0.9566081580918747" />
-      <entry key="S2" value="0.9891681181995415" />
-      <entry key="S5" value="1.078265605296783" />
-      <entry key="S10" value="1.8250797246504702" />
-      <entry key="S30" value="5.268166100231736" />
-      <entry key="S60" value="7.517189599426042" />
-      <entry key="M2" value="9.068038007896336" />
-      <entry key="M5" value="10.175814968502124" />
-      <entry key="M10" value="10.578818374276" />
-      <entry key="M15" value="10.71715180135542" />
-      <entry key="M30" value="10.85753531941639" />
-      <entry key="H1" value="10.928524915789094" />
-      <entry key="H2" value="11.07645377679753" />
-      <entry key="H4" value="20.409247518489934" />
-      <entry key="D1" value="413.54923846122495" />
-      <entry key="W1" value="781.7356419177067" />
+      <entry key="MS100" value="0.9788956390313558" />
+      <entry key="MS500" value="1.4999031640310891" />
+      <entry key="S2" value="3.3744883499456724" />
+      <entry key="S5" value="6.454355017056042" />
+      <entry key="S10" value="9.657907347876003" />
+      <entry key="S30" value="13.93538712857781" />
+      <entry key="S60" value="16.730725467519342" />
+      <entry key="M2" value="21.023002579905082" />
+      <entry key="M5" value="26.95821687504168" />
+      <entry key="M10" value="30.058115793762223" />
+      <entry key="M15" value="31.267707063666155" />
+      <entry key="M30" value="32.578663985418174" />
+      <entry key="H1" value="33.27495895593268" />
+      <entry key="H2" value="33.74392441098799" />
+      <entry key="H4" value="43.152964753333414" />
+      <entry key="D1" value="435.87709082630937" />
+      <entry key="W1" value="804.5553074610785" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -122,6 +116,9 @@
     "Python tests.Python tests for tests.test_login_page.test_login_page.test_login_page.executor": "Run",
     "Python tests.Python tests for tests.test_login_page.test_login_page.test_login_page_using_basepage.executor": "Run",
     "Python tests.Python tests for tests.test_page_navigation.test_navigation.test_navigation.executor": "Run",
+    "Python tests.Python tests in test_login_page.py.executor": "Run",
+    "Python tests.Python tests in test_navigation.py.executor": "Run",
+    "Python tests.Python tests in tests.executor": "Run",
     "Python.login_page.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -271,7 +268,7 @@
       <option name="presentableId" value="Default" />
       <updated>1797891009557</updated>
       <workItem from="1797891010600" duration="15212000" />
-      <workItem from="1797967807759" duration="8597000" />
+      <workItem from="1797967807759" duration="9072000" />
     </task>
     <task id="LOCAL-00001" summary="first selenium projct with POM">
       <option name="closed" value="true" />
@@ -297,7 +294,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797904602560</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="final_version before learning jenkins">
+      <option name="closed" value="true" />
+      <created>1798058535296</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1798058535296</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -318,7 +323,8 @@
     <MESSAGE value="pom navigation and return types" />
     <MESSAGE value="first selenium projct with POM" />
     <MESSAGE value="pom (with pyfixture depandency)" />
-    <option name="LAST_COMMIT_MESSAGE" value="pom (with pyfixture depandency)" />
+    <MESSAGE value="final_version before learning jenkins" />
+    <option name="LAST_COMMIT_MESSAGE" value="final_version before learning jenkins" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -332,7 +338,7 @@
     </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/POM_Selenium_Project$.coverage" NAME=" Coverage Results" MODIFIED="1798058195515" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/POM_Selenium_Project$.coverage" NAME=" Coverage Results" MODIFIED="1798058417737" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/POM_Selenium_Project$login_page.coverage" NAME="login_page Coverage Results" MODIFIED="1797900899844" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/PAGES/Login_Page" />
   </component>
 </project>
